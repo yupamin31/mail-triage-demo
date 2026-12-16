@@ -1,5 +1,9 @@
 # Mail Triage Demo
 
+[![CI](https://github.com/yupamin31/mail-triage-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/yupamin31/mail-triage-demo/actions/workflows/ci.yml)
+
+リポジトリ: https://github.com/yupamin31/mail-triage-demo
+
 転職活動のメールを **取得 → AI要約 → 分類 → 返信案 → 人間の承認** の順に処理するデモです。
 AIには下書きまでを任せ、承認は人間だけが行います。
 
@@ -10,6 +14,8 @@ Python / FastAPI / SQLite / 素のJavaScript で作っています。APIキー�
 ## 試す
 
 ```bash
+git clone https://github.com/yupamin31/mail-triage-demo.git
+cd mail-triage-demo
 docker compose up --build
 ```
 
