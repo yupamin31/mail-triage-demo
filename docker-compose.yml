@@ -1,0 +1,21 @@
+services:
+  demo:
+    build: .
+    # The app has no login, so it is published on this machine only.
+    ports:
+      - "127.0.0.1:8080:8080"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - demo-data:/srv/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  demo-data:

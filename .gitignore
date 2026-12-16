@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+.DS_Store
+
+# Local data and credentials must never be committed.
+data/
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+*token*.json
+*credentials*.json
+client_secret*.json
